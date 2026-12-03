@@ -2,7 +2,7 @@
 
 A one-button pixel-art endless runner in plain JavaScript + `<canvas>`. No engine, no build step.
 
-**Play:** open `index.html` in a browser. Space / ↑ / click / tap to jump, hold to jump higher.
+**[Play it in your browser →](https://raunakgurud09.github.io/pixel-runner/)** or open `index.html` locally. Space / ↑ / click / tap to jump, hold to jump higher.
 
 ## Learn from it
 Open `game.js` and search for `LEARN` — each tag explains one concept:
